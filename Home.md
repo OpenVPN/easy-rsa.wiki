@@ -3,4 +3,4 @@ This wiki is very terse at the moment and mostly related to development planning
 Development resources
 ----
 
-* [Development milestone targets](Development-milestones)
+* [Development milestone targets](wiki:Development-milestones)
