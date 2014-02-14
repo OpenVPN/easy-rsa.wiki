@@ -1,6 +1,6 @@
 # Current roadmap focus
 
-At this point, the current goal is to stabilize features and documentation for a 3.0.0 (non-rc) release. A soft target date of a Feb 01 release is the current ballbark estimate.
+At this point, the current goal is to stabilize features and documentation for a 3.0.0 (non-rc) release. A soft target date of a Feb 22 release is the current ballbark estimate.
 
 ## 3.0 branch release
 
