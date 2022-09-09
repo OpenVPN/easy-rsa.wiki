@@ -21,7 +21,7 @@ If an earlier version of `easyrsa` has been used to `renew` a certificate:
 
 12. Use `revoke-renewed <commonName> [reason]`
 
-    This will revoke the old certificate, which has been replaced by a new certificate.
+    This will **revoke** the old certificate, which has been **replaced** by a new certificate.
 
 ### `renew` found an old certificate for `<commonName>` ?
 
