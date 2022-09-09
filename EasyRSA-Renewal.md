@@ -23,6 +23,12 @@ If an earlier version of `easyrsa` has been used to `renew` a certificate:
 
     This will revoke the old certificate, which has been replaced by a new certificate.
 
+### `renew` found an old certificate for `<commonName>` ?
+
+21. Use `revoke-renewed <commonName> [reason]`
+
+
+
 ## Update CRL
 
 See `easyrsa help gen-crl`
