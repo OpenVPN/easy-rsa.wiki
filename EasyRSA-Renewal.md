@@ -13,10 +13,10 @@
 
 ### `revoke-renewed` cannot find certificates for `<commonName>` ?
 
-If an earlier version of `easyrsa` has been used to renewed a certificate:
+If an earlier version of `easyrsa` has been used to `renew` a certificate:
 
 11. Use `rewind-renew <serialNumber>`
 
-    This will save the files stored by `serialNumber` back to a file named by `<commonName>`.
+    This will save the files stored by `serialNumber` back to files named by `<commonName>`.
 
 12. Use `revoke-renewed <commonName> [reason]`
