@@ -4,7 +4,7 @@
 
 ## `renew` How ?
 
-1. Upgrade to EasyRSA Version 3.1.1 - URL Not Available.
+1. **Upgrade to EasyRSA Version 3.1.1**
 2. Use `renew <commonName>`
 
     This will leave **two** certificate for `<commonName>`.
