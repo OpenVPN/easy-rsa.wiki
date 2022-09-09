@@ -7,11 +7,11 @@
 1. Upgrade to EasyRSA Version 3.1.1 - URL Not Available.
 2. Use `renew <commonName>`
 
-    This will leave **two** certificates for `<commonName>`.
+    This will leave **two** certificate for `<commonName>`.
 
 3. Use `revoke-renewed <commonName> [reason]`
 
-### `revoke-renewed` cannot find certificates for `<commonName>`
+### `revoke-renewed` cannot find certificates for `<commonName>` ?
 
 If an earlier version of `easyrsa` has been used to renewed a certificate:
 
