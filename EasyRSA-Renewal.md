@@ -1,19 +1,19 @@
-## `renew` Why ?
+## o `renew` Why ?
 
     Because a certificate expired but nothing else changed.
 
-## `renew` How ?
+## o `renew` How ?
 
 1. **Upgrade to EasyRSA Version 3.1.1**
-2. Use `renew <commonName>`
+ 2. Use `renew <commonName>`
 
     This will leave **two** certificate for `<commonName>`.
 
 3. Use `revoke-renewed <commonName> [reason]`
 
-### `revoke-renewed` cannot find certificates for `<commonName>` ?
+### * `revoke-renewed` cannot find certificates for `<commonName>` ?
 
-If an earlier version of `easyrsa` has been used to `renew` a certificate:
+- If an earlier version of `easyrsa` has been used to `renew` a certificate:
 
 11. Use `rewind-renew <serialNumber>`
 
@@ -23,12 +23,12 @@ If an earlier version of `easyrsa` has been used to `renew` a certificate:
 
     This will **revoke** the old certificate, which has been **replaced** by a new certificate.
 
-### `renew` found an old certificate for `<commonName>` ?
+### * `renew` found an old certificate for `<commonName>` ?
 
 21. Use `revoke-renewed <commonName> [reason]`
 
 
 
-## Update CRL
+## * Update CRL
 
 See `easyrsa help gen-crl`
