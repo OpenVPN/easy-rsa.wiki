@@ -13,6 +13,7 @@
 
     This will leave **one renewed** certificate for `<commonName>`.
 
+
 ### > `revoke-renewed` cannot find certificates for `<commonName>` ?
 
 - If an earlier version of `easyrsa` has been used to `renew` a certificate:
