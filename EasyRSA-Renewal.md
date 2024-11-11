@@ -1,3 +1,7 @@
+## More detailed information: [EasyRSA-Renew-and-Revoke.md](https://github.com/OpenVPN/easy-rsa/blob/master/doc/EasyRSA-Renew-and-Revoke.md)
+
+----
+
 ## > `renew` Why ?
 
     Because a certificate expired but nothing else changed.
